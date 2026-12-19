@@ -1,0 +1,93 @@
+/* Mobile-first styles for Riverbend Yoga Studio */
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+font-size: 16px;
+line-height: 1.6;
+background-color: #FFF8F0; /* cream */
+color: #2F2A26; /* charcoal */
+}
+
+header,
+footer {
+background-color: #6B3E26; /* brown */
+color: #FFF8F0;
+padding: 16px;
+}
+
+h1 {
+font-family: Georgia, serif;
+font-size: 28px;
+margin: 0 0 10px 0;
+}
+
+h2 {
+font-family: Georgia, serif;
+font-size: 22px;
+color: #6B3E26;
+margin-top: 0;
+}
+
+nav ul {
+list-style: none;
+padding: 0;
+margin: 0;
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
+
+nav a {
+color: #FFF8F0;
+text-decoration: none;
+font-weight: bold;
+}
+
+main {
+max-width: 960px;
+margin: 0 auto;
+padding: 16px;
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+
+section,
+fieldset {
+background-color: #D88C5A; /* peach */
+color: #2F2A26;
+padding: 16px;
+border-radius: 8px;
+border: 2px solid #6B3E26;
+}
+
+img {
+max-width: 100%;
+height: auto;
+display: block;
+}
+
+button {
+background-color: #6B3E26;
+color: #FFF8F0;
+border: none;
+padding: 10px 16px;
+font-size: 16px;
+cursor: pointer;
+}
+
+/* Larger screens */
+@media (min-width: 768px) {
+nav ul {
+flex-direction: row;
+gap: 20px;
+}
+
+main {
+padding: 24px;
+}
+}
